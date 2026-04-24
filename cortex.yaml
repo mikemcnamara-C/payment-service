@@ -1,0 +1,18 @@
+info:
+  title: Payment Service
+  description: Handles payment processing and transaction management
+  x-cortex-tag: payment-service
+  x-cortex-type: service
+  x-cortex-owners:
+    - type: group
+      name: payments-team
+  x-cortex-tier: 1
+  x-cortex-slack:
+    channel: "#payments-alerts"
+  x-cortex-git:
+    github:
+      repo: mikemcnamara-C/payment-service
+  x-cortex-language: python
+  x-cortex-custom-metadata:
+    domain: payments
+    environment: production
